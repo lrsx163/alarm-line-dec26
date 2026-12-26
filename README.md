@@ -10,6 +10,7 @@ Toothpaste Counts as Breakfast — one half-asleep line bargained with an alarm 
 
 ```sh
 python3 main.py
+cat /output/entry.txt
 ```
 
 ---
